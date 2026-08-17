@@ -1,0 +1,11 @@
+Policy,Agent,Role,Score,Decision
+Increase Government Spending,Unemployed Person,Unemployed worker,20,SUPPORT
+Increase Government Spending,Small Business Owner,Small business owner,-7,OPPOSE
+Increase Government Spending,Government Employee,Public sector employee,14,SUPPORT
+Increase Government Spending,Economist,Economic analyst,-3,OPPOSE
+Increase Government Spending,Taxpayer,Ordinary taxpayer,-18,OPPOSE
+Reduce Government Spending,Unemployed Person,Unemployed worker,-5,OPPOSE
+Reduce Government Spending,Small Business Owner,Small business owner,34,SUPPORT
+Reduce Government Spending,Government Employee,Public sector employee,3,SUPPORT
+Reduce Government Spending,Economist,Economic analyst,28,SUPPORT
+Reduce Government Spending,Taxpayer,Ordinary taxpayer,38,SUPPORT
